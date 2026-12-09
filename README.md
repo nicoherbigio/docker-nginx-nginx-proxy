@@ -4,7 +4,7 @@
 
 ## Supported tags and respective `Dockerfile` links
 
- * [`1.30`, `1.30-trixie`, `1.30.8`, `1.30.8-trixie`](https://github.com/nicoherbigio/docker-nginx-nginx-proxy/blob/main/1.30/debian/default/Dockerfile)
+ * [`1.30`, `1.30-trixie`, `1.30.9`, `1.30.9-trixie`](https://github.com/nicoherbigio/docker-nginx-nginx-proxy/blob/main/1.30/debian/default/Dockerfile)
 
 ## How to get this image
 

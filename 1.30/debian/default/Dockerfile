@@ -1,4 +1,4 @@
-FROM nginx:1.30.8-trixie
+FROM nginx:1.30.9-trixie
 
 LABEL maintainer="Nico Herbig <nico@nicoherbig.io>"
 
